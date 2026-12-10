@@ -4,7 +4,7 @@
 
 ## REGNO: 212225240009
 
-## DATE: 6/12/2026
+## DATE: 6/12/2026.
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
