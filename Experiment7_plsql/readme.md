@@ -1,8 +1,8 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
 
-## NAME: HEMAVARSHINI A
+## NAME: ANGELIN GRACY.R
 
-## REGNO: 212225040127
+## REGNO: 212225240009
 
 ## DATE: 6/12/2026
 ## AIM
